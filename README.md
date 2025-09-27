@@ -31,7 +31,7 @@ URL: http://localhost:3000/api/auth/login
 ![alt text](public/results/login.png)
 
 Copy token to acces resource later.
-d. Go to profile with token
+## d. Go to profile with token
 Method: GET
 URL: http://localhost:3000/api/auth/profile
 ![alt text](public/results/profiles.png)
